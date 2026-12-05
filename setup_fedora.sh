@@ -65,9 +65,12 @@ ibus restart 2>/dev/null || ibus-daemon -drx
 gsettings set org.gnome.desktop.input-sources sources \
   "[('xkb','de+nodeadkeys'),('xkb','uk'),('ibus','libpinyin'),('ibus','mozc-jp')]"
 
-# install yt-dlp
-sudo curl -L https://github.com/yt-dlp/yt-dlp/releases/latest/download/yt-dlp -o /usr/local/bin/yt-dlp
-sudo chmod +x /usr/local/bin/yt-dlp
+# --- yt-dlp + deno (pipx, user-level) ---
+sudo dnf install -y pipx
+pipx ensurepath
+pipx install "yt-dlp[default]"
+pipx install deno
+export PATH="$HOME/.local/bin:$PATH"
 
 # install mpvacious
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Ajatt-Tools/mpvacious/HEAD/scripts/install.sh)"
