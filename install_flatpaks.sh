@@ -3,7 +3,6 @@
 flatpak_apps=(
     net.ankiweb.Anki
     org.gimp.GIMP
-    com.discordapp.Discord
     org.telegram.desktop 
     org.torproject.torbrowser-launcher
     md.obsidian.Obsidian
@@ -15,6 +14,10 @@ flatpak_apps=(
     io.bassi.Amberol
     org.gnome.World.PikaBackup
     org.mozilla.thunderbird
+    de.haeckerfelix.Shortwave
+    net.pcsx2.PCSX2
+    org.libretro.RetroArch
+    org.DolphinEmu.dolphin-emu
 )
 
 # Add Flathub remote to user scope
