@@ -18,6 +18,7 @@ flatpak_apps=(
     net.pcsx2.PCSX2
     org.libretro.RetroArch
     org.DolphinEmu.dolphin-emu
+    dev.vencord.Vesktop
 )
 
 # Add Flathub remote to user scope
